@@ -1,32 +1,41 @@
-# python-learning-journey
+# 🐍 Python Learning Journey
 
-Building my foundations in Python, AI, and machine learning through hands-on projects.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-AI_%26_ML_Foundations-orange?style=for-the-badge)
+![Code Style](https://img.shields.io/badge/Code_Style-PEP_8-blue?style=for-the-badge)
 
-## Python Learning Journey
+> **A structured, hands-on documentation of my journey from Python fundamentals to Artificial Intelligence & Machine Learning engineering.**
 
-> My journey from Python fundamentals toward AI engineering.
+---
 
-### About This Repository
+## 📌 About This Repository
 
-This repository documents my hands-on Python practice, problem-solving exercises, and small projects as I build a strong foundation for AI and machine learning.
+This repository serves as my personal knowledge base and code portfolio. Every module is written following **PEP 8** guidelines with clean formatting, clear comments, and practical examples—focusing on deep understanding rather than blind copy-pasting.
 
-### Learning Roadmap
+---
 
-- [x] Create my GitHub learning repository
-- [x] Python fundamentals (syntax, data structures, functions, modules, file & exception handling)
-- [ ] Problem-solving exercises
-- [ ] Object-Oriented Programming (OOP)
-- [ ] Data structures and algorithms
-- [ ] Testing and clean code practices
-- [ ] NumPy, pandas, and data analysis
-- [ ] Machine learning and AI projects
+## 🗺️ Learning Roadmap
 
-### Repository Structure
+| Phase | Module / Topic | Status |
+| :--- | :--- | :---: |
+| **01** | **Repository Setup & Environment** | ✅ Completed |
+| **02** | **Python Fundamentals** *(Syntax, Data Structures, Functions, Modules, File & Exception Handling)* | ✅ Completed |
+| **03** | **Object-Oriented Programming (OOP)** *(Classes, Inheritance, Encapsulation, Polymorphism)* | 🔄 In Progress |
+| **04** | **Problem-Solving Exercises** *(Logic Building & Algorithmic Challenges)* | 🔄 In Progress |
+| **05** | **Data Structures & Algorithms (DSA)** | ⏳ Planned |
+| **06** | **Testing & Clean Code Practices** | ⏳ Planned |
+| **07** | **Data Science Stack** *(NumPy, Pandas, Matplotlib)* | ⏳ Planned |
+| **08** | **Machine Learning & AI Projects** | ⏳ Planned |
+
+---
+
+## 📂 Repository Structure
 
 ```text
 python-learning-journey/
-├── README.md
-├── basics/
-├── oop/
-├── problem-solving/
-└── projects/
+├── basics/              # Core Python syntax, built-ins, file & exception handling (19 modules)
+├── oop/                 # Object-Oriented Programming concepts & implementations
+├── problem-solving/     # Logic-building exercises categorized by difficulty
+├── projects/            # Mini-projects and practical applications
+└── README.md            # Project overview and learning roadmap

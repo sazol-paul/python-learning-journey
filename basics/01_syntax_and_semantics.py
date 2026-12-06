@@ -13,9 +13,9 @@ print(name)
 print(age)
 
 
-#==========================
+#=============================
 #Indentation
-#==========================
+#=============================
 
 #Python uses indentation to define blocks of code. Consistent use of spaces (commonly 4) or a tab is required.
 
